@@ -1,0 +1,74 @@
+---
+---
+@import "{{ site.theme }}";
+
+/* Fondo suave para toda la página */
+body {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e6fffa 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Barra superior con degradado morado y azul */
+.site-header {
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  border-top: none;
+  border-bottom: 4px solid #312e81;
+  padding: 15px 0;
+}
+
+.site-title, .site-title:visited {
+  color: #ffffff !important;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Tarjeta blanca central con sombra */
+.page-content .wrapper {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.12);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Títulos con color vibrante */
+.post-title, .page-heading {
+  color: #4f46e5;
+  font-weight: 800;
+}
+
+/* Caja destacada para los metadatos de GitHub */
+.metadata-card {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  border-left: 6px solid #4f46e5;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px 0;
+  font-size: 1.15em;
+  color: #1e1b4b;
+}
+
+.badge-project {
+  background-color: #4f46e5;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+.badge-owner {
+  background-color: #0d9488;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+/* Estilo para la imagen principal */
+.hero-banner {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
