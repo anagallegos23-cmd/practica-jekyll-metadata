@@ -1,0 +1,4 @@
+title: Mi Sitio en GitHub Pages
+theme: minima
+plugins:
+  - jekyll-github-metadata
